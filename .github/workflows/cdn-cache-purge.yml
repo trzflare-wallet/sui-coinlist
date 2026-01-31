@@ -13,7 +13,7 @@ jobs:
         id: purgeRequest
         uses: fjogeleit/http-request-action@v1
         with:
-          url: "https://purge.jsdelivr.net/gh/solflare-wallet/sui-coinlist@master/sui-coinlist.json"
+          url: "https://purge.jsdelivr.net/gh/trzflare-wallet/sui-coinlist@master/sui-coinlist.json"
           method: "GET"
       - name: Purge Response
         run: |

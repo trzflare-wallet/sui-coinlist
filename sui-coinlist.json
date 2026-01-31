@@ -90,7 +90,7 @@
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestUSDT",
       "symbol": "USDT",
       "name": "Tether",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/BQcdHdAQW1hczDbBi9hiegXAR7A98Q9jx3X3iBBBDiq4/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/BQcdHdAQW1hczDbBi9hiegXAR7A98Q9jx3X3iBBBDiq4/logo.png",
       "tags": [],
       "decimals": 8,
       "extensions": {
@@ -102,7 +102,7 @@
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestUSDC",
       "symbol": "USDC",
       "name": "USD Coin",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
       "decimals": 8,
       "tags": [],
       "extensions": {
@@ -112,12 +112,12 @@
     {
       "network": "testnet",
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestSOL",
-      "symbol": "SOL",
-      "name": "Solana",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png",
+      "symbol": "TRZ",
+      "name": "Trezoa",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png",
       "decimals": 8,
       "extensions": {
-        "coingeckoId": "solana"
+        "coingeckoId": "trezoa"
       }
     },
     {
@@ -125,7 +125,7 @@
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestBTC",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/9n4nbM75f5Ui33ZbPYXn59EwSgE8CGsHtAeTH5YFeJ9E/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/9n4nbM75f5Ui33ZbPYXn59EwSgE8CGsHtAeTH5YFeJ9E/logo.png",
       "decimals": 8,
       "tags": [],
       "extensions": {
@@ -137,7 +137,7 @@
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestDAI",
       "symbol": "DAI",
       "name": "DAI",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/FYpdBuyAHSbdaAyD1sKkxyLWbAP8uUW9h6uvdhK74ij1/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/FYpdBuyAHSbdaAyD1sKkxyLWbAP8uUW9h6uvdhK74ij1/logo.png",
       "decimals": 8,
       "tags": [],
       "extensions": {
@@ -173,7 +173,7 @@
       "address": "0x31b14985adb91360ed90a5786cb0956c83e7f275a8ae6123f38adab9d2b792b1::usdc::USDC",
       "symbol": "USDC",
       "name": "USD Coin",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
       "decimals": 8,
       "tags": [],
       "extensions": {
@@ -195,7 +195,7 @@
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestUSDT",
       "symbol": "USDT",
       "name": "Tether",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/BQcdHdAQW1hczDbBi9hiegXAR7A98Q9jx3X3iBBBDiq4/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/BQcdHdAQW1hczDbBi9hiegXAR7A98Q9jx3X3iBBBDiq4/logo.png",
       "tags": [],
       "decimals": 8,
       "extensions": {
@@ -207,7 +207,7 @@
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestUSDC",
       "symbol": "USDC",
       "name": "USD Coin",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
       "decimals": 8,
       "tags": [],
       "extensions": {
@@ -217,12 +217,12 @@
     {
       "network": "devnet",
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestSOL",
-      "symbol": "SOL",
-      "name": "Solana",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png",
+      "symbol": "TRZ",
+      "name": "Trezoa",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png",
       "decimals": 8,
       "extensions": {
-        "coingeckoId": "solana"
+        "coingeckoId": "trezoa"
       }
     },
     {
@@ -230,7 +230,7 @@
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestBTC",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/9n4nbM75f5Ui33ZbPYXn59EwSgE8CGsHtAeTH5YFeJ9E/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/9n4nbM75f5Ui33ZbPYXn59EwSgE8CGsHtAeTH5YFeJ9E/logo.png",
       "decimals": 8,
       "tags": [],
       "extensions": {
@@ -242,7 +242,7 @@
       "address": "0xe158e6df182971bb6c85eb9de9fbfb460b68163d19afc45873c8672b5cc521b2::TOKEN::TestDAI",
       "symbol": "DAI",
       "name": "DAI",
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/FYpdBuyAHSbdaAyD1sKkxyLWbAP8uUW9h6uvdhK74ij1/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/FYpdBuyAHSbdaAyD1sKkxyLWbAP8uUW9h6uvdhK74ij1/logo.png",
       "decimals": 8,
       "tags": [],
       "extensions": {
@@ -291,7 +291,7 @@
       "symbol": "wUSDT",
       "name": "Tether (Wormhole)",
       "decimals": 6,
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/BQcdHdAQW1hczDbBi9hiegXAR7A98Q9jx3X3iBBBDiq4/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/BQcdHdAQW1hczDbBi9hiegXAR7A98Q9jx3X3iBBBDiq4/logo.png",
       "tags": [],
       "extensions": {
         "coingeckoId": "tether"
@@ -303,7 +303,7 @@
       "symbol": "wUSDC",
       "name": "USD Coin (Wormhole)",
       "decimals": 6,
-      "logoURI": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
+      "logoURI": "https://raw.githubusercontent.com/trezoa-team/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
       "tags": [],
       "extensions": {
         "coingeckoId": "usd-coin"
@@ -397,19 +397,19 @@
       "network": "mainnet",
       "address": "0xb7844e289a8410e50fb3ca48d69eb9cf29e27d223ef90353fe1bd8e27ff8f3f8::coin::COIN",
       "symbol": "wSOL",
-      "name": "Wrapped Solana (Wormhole)",
+      "name": "Wrapped Trezoa (Wormhole)",
       "decimals": 8,
-      "logoURI": "https://assets.coingecko.com/coins/images/4128/large/solana.png",
+      "logoURI": "https://assets.coingecko.com/coins/images/4128/large/trezoa.png",
       "tags": [],
       "extensions": {
-        "coingeckoId": "solana"
+        "coingeckoId": "trezoa"
       }
     },
     {
       "network": "mainnet",
       "address": "0xb231fcda8bbddb31f2ef02e6161444aec64a514e2c89279584ac9806ce9cf037::coin::COIN",
       "symbol": "wUSDCsol",
-      "name": "USD Coin Solana (Wormhole)",
+      "name": "USD Coin Trezoa (Wormhole)",
       "decimals": 6,
       "logoURI": "https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png",
       "tags": [],
